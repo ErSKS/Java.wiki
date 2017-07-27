@@ -1,0 +1,40 @@
+# Welcome to the **Java Training** @Khwopa Engineering College !
+
+**Participants:**
+* Ajay Shrestha (710301)
+* Amrit Duwal (710302)
+* Anish Karmi (710303)
+* Anu Shrestha (710304)
+* Basana Ranjitkar (710306)
+* Divya Sharma (710309)
+* Jagdish Duwal (710310)
+* Kajal Maharjan (710312)
+* Kiran Banmala (710313)
+* Mahesh Yakami (710314)
+* Milan Adhikari (710315)
+* Nabin Bikram Shah (710316)
+* Prabin Saiju (710319)
+* Pujan Changubhari (710321)
+* Rabin Dumaru (710322)
+* Rabina Prajapati (710323)
+* Ragen Maharjan (710324)
+* Rajju Shrestha (710326)
+* Raken Shahi (710327)
+* Renish Dumaru (710328)
+* Ritu Ratnam (710330)
+* Riva Bhandari (710331)
+* Roshan Shrestha (710332)
+* Roshan Twanabashu (710333)
+* Sajan Basnet (710336)
+* Samikshya Shrestha (710338)
+* Sanima Shrestha (710340)
+* Sanjeev Tamang (710341)
+* Saru Manandhar (710342)
+* Shraddha Duwal (710343)
+* Sudan Krishna Shrestha (710345)
+* Susan Chikanbanjar (710346)
+* Sushant Ghimire (710347)
+
+**Trainer**
+* Er. Shiva K. Shrestha
+
